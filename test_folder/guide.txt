@@ -1,0 +1,1 @@
+Read files not in binary mode.
